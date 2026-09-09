@@ -44,8 +44,8 @@ Estudante de Engenharia de Computação focado no desenvolvimento de aplicaçõe
 ### 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="160em" src="https://github-stats-extended.vercel.app/api?username=SEU_USERNAME_AQUI&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="160em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=SEU_USERNAME_AQUI&layout=compact&theme=tokyonight" alt="Top Langs" />
+  <img height="160em" src="https://github-stats-extended.vercel.app/api?username=iurycar&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img height="160em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=iurycar&layout=compact&theme=tokyonight" alt="Top Langs" />
 </p>
 
 ---
