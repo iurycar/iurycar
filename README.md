@@ -14,7 +14,6 @@ Computer Engineering student focused on full stack application development, soft
 
 - 🌱 Deepening my knowledge in **Python, Java, React, Networking, and Embedded Systems**
 - 💬 Ask me about **Backend, React, database modeling, or KiCad**
-- 📫 Get in touch: **iurycardoso2001@gmail.com**
 
 ---
 
